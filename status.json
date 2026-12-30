@@ -1,0 +1,11 @@
+{
+  "name": "AviationE6BKit",
+  "slug": "aviatione6bkit",
+  "topic": "零依赖 Python 航空 E6B 计算工具：风修正角与地速、航向/航迹互算、密度高度与气压高度、真空速估算、燃油与航程时间、单位换算、CLI（仅供学习非飞行依据）",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 50,
+  "tests_total": 50,
+  "updated_at": "2026-12-30T16:09:11+08:00",
+  "note": "去重通过：扫描本地356个status.json无AviationE6BKit及E6B功能重复，与PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit不重复；web搜索GitHub精确名AviationE6BKit无占用仓库，保留原名。50个unittest全过并在全新复制目录复跑确认；仅供学习非飞行依据；未发布未推送无远程"
+}
